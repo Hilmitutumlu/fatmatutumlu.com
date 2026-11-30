@@ -1,0 +1,29 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.ad }}: {{ site.slogan }}</title>
+    <link>{{ site.url }}/</link>
+    <atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>{{ site.aciklama }}</description>
+    <language>tr</language>
+    {%- if collections.yazilar.length %}
+    <lastBuildDate>{{ collections.yazilar[0].date | rfcTarih }}</lastBuildDate>
+    {%- endif %}
+    {%- for y in collections.yazilar | ilk(20) %}
+    <item>
+      <title>{{ y.data.title }}</title>
+      <link>{{ site.url }}{{ y.url }}</link>
+      <guid isPermaLink="true">{{ site.url }}{{ y.url }}</guid>
+      <pubDate>{{ y.date | rfcTarih }}</pubDate>
+      {%- if y.data.kategori %}
+      <category>{{ y.data.kategori }}</category>
+      {%- endif %}
+      <description>{{ y.content | escape }}</description>
+    </item>
+    {%- endfor %}
+  </channel>
+</rss>

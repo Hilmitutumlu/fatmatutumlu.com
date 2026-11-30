@@ -1,0 +1,62 @@
+# Pages CMS (https://app.pagescms.org) yazı paneli ayarları.
+# Bu dosya sadece paneli tanımlar; sitenin nasıl derlendiğini değiştirmez.
+
+media:
+  input: src/assets/gorseller/yazilar
+  output: /assets/gorseller/yazilar
+
+content:
+  - name: yazilar
+    label: Yazılar
+    type: collection
+    path: src/yazilar
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, kategori, taslak]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: Başlık
+        type: string
+        required: true
+      - name: date
+        label: Yayın tarihi
+        type: date
+        required: true
+      - name: kategori
+        label: "Kategori (örneğin Osmanlı Tarihi, Cumhuriyet Tarihi, Dünya Tarihi)"
+        type: string
+      - name: ozet
+        label: "Kısa özet (listelerde görünür; boş bırakılırsa yazının başından alınır)"
+        type: text
+      - name: kapak
+        label: Kapak görseli (isteğe bağlı)
+        type: image
+      - name: kapakAciklama
+        label: Kapak görselinin kısa açıklaması
+        type: string
+      - name: taslak
+        label: Taslak (işaretliyse sitede görünmez)
+        type: boolean
+      - name: body
+        label: Yazı
+        type: rich-text
+        options:
+          preserve:
+            - { start: "[^", end: "]" }
+
+  - name: hakkimda
+    label: Hakkımda sayfası
+    type: file
+    path: src/hakkimda.md
+    fields:
+      - name: title
+        label: Başlık
+        type: string
+      - name: body
+        label: Metin
+        type: rich-text
+
+settings:
+  content:
+    merge: true

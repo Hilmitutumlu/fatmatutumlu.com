@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+---
+<section class="sayfa-ust kap">
+  <h1>{{ title }}</h1>
+</section>
+{% include "partials/ayrac.njk" %}
+<section class="hakkimda kap" style="max-width: 980px">
+  {% set lv = gorseller.guve %}{% set lvSinif = "" %}{% set lvBoyut = "(min-width: 760px) 300px, 240px" %}{% include "partials/levha.njk" %}
+  <div class="yazi-govde">
+{{ content | safe }}
+  </div>
+</section>

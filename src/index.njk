@@ -1,0 +1,66 @@
+---
+layout: layouts/base.njk
+permalink: /
+---
+<section class="giris kap">
+  <div class="giris-metin">
+    <p class="ust-baslik"><svg class="ikon" aria-hidden="true"><use href="#i-kelebek"/></svg>1789'dan günümüze</p>
+    <h1>Geçmişin <em>satır aralarında</em></h1>
+    <p class="giris-paragraf">Tarih öğretmeni Fatma Tutumlu'nun yakın çağ tarihi üzerine yazıları. Fransız İhtilali'yle başlayan bu çağın olaylarına, insanlarına ve belgelerine dair okumalar ve notlar.</p>
+    <div class="dugmeler">
+      <a class="dugme" href="/yazilar/">Yazıları okuyun</a>
+      <a class="dugme ikincil" href="/hakkimda/">Hakkımda</a>
+    </div>
+  </div>
+  <div class="giris-levha">
+    {% set lv = gorseller.gul %}{% set lvSinif = "" %}{% set lvYukleme = "eager" %}{% set lvBoyut = "(min-width: 760px) 400px, 300px" %}{% include "partials/levha.njk" %}
+    <svg class="ucan u1" aria-hidden="true"><use href="#i-kelebek"/></svg>
+    <svg class="ucan u2" aria-hidden="true"><use href="#i-ari"/></svg>
+  </div>
+</section>
+
+<section class="bolum kap" aria-labelledby="son-yazilar">
+  <header class="bolum-baslik">
+    <svg class="dal ters" aria-hidden="true"><use href="#i-dal"/></svg>
+    <h2 id="son-yazilar">Son Yazılar</h2>
+    <svg class="dal" aria-hidden="true"><use href="#i-dal"/></svg>
+  </header>
+  {% if collections.yazilar.length %}
+    {% set liste = collections.yazilar | ilk(6) %}{% set baslangic = 1 %}{% include "partials/fihrist.njk" %}
+    {% if collections.yazilar.length > 6 %}<p class="tumu"><a href="/yazilar/">Bütün yazılar →</a></p>{% endif %}
+  {% else %}
+    <p class="bos">Yakında ilk yazılar burada olacak.</p>
+  {% endif %}
+</section>
+
+<section class="bolum kap" aria-labelledby="zaman-baslik">
+  <header class="bolum-baslik">
+    <svg class="dal ters" aria-hidden="true"><use href="#i-dal"/></svg>
+    <h2 id="zaman-baslik">Yakın Çağ'dan Kilometre Taşları</h2>
+    <svg class="dal" aria-hidden="true"><use href="#i-dal"/></svg>
+  </header>
+  <p class="bolum-alt">Fransız İhtilali'nden İkinci Dünya Savaşı'na, dönemin akışını belirleyen bazı dönüm noktaları.</p>
+  <div class="zaman-izgara">
+    <ol class="zaman">
+      {%- for z in zaman %}
+      <li>
+        <span class="yil">{{ z.yil }}</span>
+        <svg class="dugum" aria-hidden="true"><use href="#i-gul"/></svg>
+        <div><h3>{{ z.baslik }}</h3><p>{{ z.not }}</p></div>
+      </li>
+      {%- endfor %}
+    </ol>
+    {% set lv = gorseller.kelebekler %}{% set lvSinif = "" %}{% set lvYukleme = "lazy" %}{% set lvBoyut = "(min-width: 900px) 320px, 360px" %}{% include "partials/levha.njk" %}
+  </div>
+</section>
+
+{% include "partials/ayrac.njk" %}
+
+<section class="bolum tanitim kap" aria-labelledby="yazar">
+  {% set lv = gorseller.guve %}{% set lvSinif = "" %}{% set lvBoyut = "230px" %}{% include "partials/levha.njk" %}
+  <div>
+    <h2 id="yazar">Yazar hakkında</h2>
+    <p>Fatma Tutumlu tarih öğretmenidir ve yakın çağ tarihi alanında yüksek lisans yapmaktadır. Bu sitede dönemin olaylarına, insanlarına ve belgelerine dair yazılarını paylaşıyor.</p>
+    <a class="dugme ikincil" href="/hakkimda/">Daha fazlası</a>
+  </div>
+</section>

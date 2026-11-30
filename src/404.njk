@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+permalink: /404.html
+title: Sayfa bulunamadı
+eleventyExcludeFromCollections: true
+---
+<section class="bulunamadi kap">
+  {% set lv = gorseller.bocek %}{% set lvSinif = "" %}{% set lvYukleme = "eager" %}{% set lvBoyut = "260px" %}{% include "partials/levha.njk" %}
+  <div>
+    <p class="ust-baslik"><svg class="ikon" aria-hidden="true"><use href="#i-bocek"/></svg>Hata 404</p>
+    <h1>Bu sayfa arşivde <em>bulunamadı</em></h1>
+    <p>Aradığınız sayfa taşınmış ya da hiç var olmamış olabilir. Ana sayfaya dönerek ya da yazılar listesine bakarak devam edebilirsiniz.</p>
+    <div class="dugmeler">
+      <a class="dugme" href="/">Ana sayfa</a>
+      <a class="dugme ikincil" href="/yazilar/">Yazılar</a>
+    </div>
+  </div>
+</section>

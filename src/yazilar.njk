@@ -1,0 +1,43 @@
+---
+layout: layouts/base.njk
+permalink: /yazilar/
+title: Yazılar
+description: Fatma Tutumlu'nun yakın çağ tarihi üzerine bütün yazıları.
+sayfaJs: kategori.js
+---
+<section class="sayfa-ust kap">
+  {% set lv = gorseller.kelebekler2 %}
+  <figure class="levha serit">
+    <div class="levha-cerceve">
+      <img eleventy:ignore src="{{ lv.buyuk }}" srcset="{{ lv.buyuk }} 960w, {{ lv.genis }} 1280w" sizes="(min-width: 1160px) 1120px, 100vw" width="{{ lv.en }}" height="{{ lv.boy }}" alt="{{ lv.alt }}" decoding="async">
+      <svg class="kose k1" aria-hidden="true"><use href="#i-kose"/></svg>
+      <svg class="kose k2" aria-hidden="true"><use href="#i-kose"/></svg>
+      <svg class="kose k3" aria-hidden="true"><use href="#i-kose"/></svg>
+      <svg class="kose k4" aria-hidden="true"><use href="#i-kose"/></svg>
+    </div>
+    <figcaption><span class="levha-no">{{ lv.levha }}</span>{{ lv.kunye | safe }} · <a href="{{ lv.kaynak }}">{{ lv.eser }}</a></figcaption>
+  </figure>
+  <h1>Yazılar</h1>
+  <p class="giris-paragraf">Yakın çağ tarihi üzerine bütün yazılar, yeniden eskiye.</p>
+  {% if collections.kategoriler.length > 1 %}
+  <ul class="kategoriler" aria-label="Kategoriler">
+    <li><a href="/yazilar/" data-kategori="" aria-current="true">Tümü <span class="adet">({{ collections.yazilar.length }})</span></a></li>
+    {%- for k in collections.kategoriler %}
+    <li><a href="{{ k.ad | kategoriAdres }}" data-kategori="{{ k.ad }}">{{ k.ad }} <span class="adet">({{ k.adet }})</span></a></li>
+    {%- endfor %}
+  </ul>
+  {% endif %}
+</section>
+
+<section class="kap yazi-arsivi">
+  {% if collections.yazilar.length %}
+    {%- for grup in collections.yazilar | yillaraGore %}
+    <div class="yil-grubu">
+      <h2 class="yil-baslik">{{ grup.yil }}</h2>
+      {% set liste = grup.yazilar %}{% set baslangic = grup.baslangic %}{% include "partials/fihrist.njk" %}
+    </div>
+    {%- endfor %}
+  {% else %}
+    <p class="bos">Henüz yazı yok.</p>
+  {% endif %}
+</section>

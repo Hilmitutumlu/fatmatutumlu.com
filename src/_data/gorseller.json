@@ -1,0 +1,60 @@
+{
+  "_not": "Sitedeki süs levhaları: 19. ve 20. yüzyıl başı doğa tarihi gravürleri. Hepsi kamu malıdır (public domain / CC0) ve Wikimedia Commons üzerinden yüklenir.",
+  "gul": {
+    "kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Redoute_-_Rosa_centifolia_foliacea.jpg/500px-Redoute_-_Rosa_centifolia_foliacea.jpg",
+    "buyuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Redoute_-_Rosa_centifolia_foliacea.jpg/960px-Redoute_-_Rosa_centifolia_foliacea.jpg",
+    "en": 1408,
+    "boy": 2029,
+    "alt": "Pembe yapraklı bir gül dalının el boyaması gravürü",
+    "levha": "Levha I",
+    "kunye": "Pierre-Joseph Redouté, <i>Rosa centifolia foliacea</i>",
+    "eser": "Les Roses, Paris 1817–1824",
+    "kaynak": "https://commons.wikimedia.org/wiki/File:Redoute_-_Rosa_centifolia_foliacea.jpg"
+  },
+  "kelebekler": {
+    "kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Papillons_%28Pl._19%29_BHL48852955.jpg/500px-Papillons_%28Pl._19%29_BHL48852955.jpg",
+    "buyuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Papillons_%28Pl._19%29_BHL48852955.jpg/960px-Papillons_%28Pl._19%29_BHL48852955.jpg",
+    "genis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Papillons_%28Pl._19%29_BHL48852955.jpg/1280px-Papillons_%28Pl._19%29_BHL48852955.jpg",
+    "en": 5502,
+    "boy": 7741,
+    "alt": "Renkli kelebeklerden oluşan bir pochoir levhası",
+    "levha": "Levha II",
+    "kunye": "Émile-Allain Séguy, <i>Papillons</i>, levha 19",
+    "eser": "Paris, 1925",
+    "kaynak": "https://commons.wikimedia.org/wiki/File:Papillons_(Pl._19)_BHL48852955.jpg"
+  },
+  "guve": {
+    "kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/John-Curtis_British-Entomology_Plate-674_Lobster-Moth_Stauropus-fagi.jpg/500px-John-Curtis_British-Entomology_Plate-674_Lobster-Moth_Stauropus-fagi.jpg",
+    "buyuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/John-Curtis_British-Entomology_Plate-674_Lobster-Moth_Stauropus-fagi.jpg/960px-John-Curtis_British-Entomology_Plate-674_Lobster-Moth_Stauropus-fagi.jpg",
+    "en": 2160,
+    "boy": 3304,
+    "alt": "Kayın dalı üzerinde bir güve, tırtılı ve ayrıntı çizimleri",
+    "levha": "Levha III",
+    "kunye": "John Curtis, <i>British Entomology</i>, levha 674",
+    "eser": "Londra, 1839",
+    "kaynak": "https://commons.wikimedia.org/wiki/File:John-Curtis_British-Entomology_Plate-674_Lobster-Moth_Stauropus-fagi.jpg"
+  },
+  "bocek": {
+    "kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/British-Entomology_John-Curtis_Plate_71_Burying-or-Sexton-Beetle.jpg/500px-British-Entomology_John-Curtis_Plate_71_Burying-or-Sexton-Beetle.jpg",
+    "buyuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/British-Entomology_John-Curtis_Plate_71_Burying-or-Sexton-Beetle.jpg/960px-British-Entomology_John-Curtis_Plate_71_Burying-or-Sexton-Beetle.jpg",
+    "en": 1314,
+    "boy": 2160,
+    "alt": "Mantarların yanında bir leş böceği gravürü",
+    "levha": "Levha IV",
+    "kunye": "John Curtis, <i>British Entomology</i>, levha 71",
+    "eser": "Londra, 1825",
+    "kaynak": "https://commons.wikimedia.org/wiki/File:British-Entomology_John-Curtis_Plate_71_Burying-or-Sexton-Beetle.jpg"
+  },
+  "kelebekler2": {
+    "kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Papillons_%28Pl._4%29_BHL48852985.jpg/500px-Papillons_%28Pl._4%29_BHL48852985.jpg",
+    "buyuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Papillons_%28Pl._4%29_BHL48852985.jpg/960px-Papillons_%28Pl._4%29_BHL48852985.jpg",
+    "genis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Papillons_%28Pl._4%29_BHL48852985.jpg/1280px-Papillons_%28Pl._4%29_BHL48852985.jpg",
+    "en": 5502,
+    "boy": 7741,
+    "alt": "Sarı, mavi ve kahverengi kelebeklerden oluşan bir pochoir levhası",
+    "levha": "Levha V",
+    "kunye": "Émile-Allain Séguy, <i>Papillons</i>, levha 4",
+    "eser": "Paris, 1925",
+    "kaynak": "https://commons.wikimedia.org/wiki/File:Papillons_(Pl._4)_BHL48852985.jpg"
+  }
+}

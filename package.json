@@ -1,0 +1,16 @@
+{
+  "name": "fatmatutumlu-site",
+  "version": "1.0.0",
+  "description": "fatmatutumlu.com: Fatma Tutumlu'nun yakın çağ tarihi yazıları",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-img": "^7.1.1",
+    "markdown-it-footnote": "^4.0.0"
+  }
+}

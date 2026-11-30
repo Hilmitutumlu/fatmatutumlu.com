@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 284 30" width="284" height="30">
+<defs>
+<symbol id="i-dal" viewBox="0 0 120 24">
+    <g stroke="#5E6E52" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="none" d="M2 12.6C26 11.4 48 13.4 70 12.2C88 11.2 104 12 117 11.8"/>
+      <g style="fill:rgba(126,143,111,.3)">
+        <path d="M16 12.2C19 6.2 25.6 4.6 29.6 6.2C26.6 10.4 21.6 12.4 16 12.2Z"/>
+        <path d="M30 12.9C33.4 18.8 40 20.2 44 18.4C40.8 14.4 35.6 12.6 30 12.9Z"/>
+        <path d="M46 12.8C49.4 7 56 5.6 59.8 7.4C56.6 11.4 51.6 13.2 46 12.8Z"/>
+        <path d="M61 12.5C64.4 18.2 70.6 19.4 74.4 17.6C71.4 13.8 66.4 12.2 61 12.5Z"/>
+        <path d="M76 12C79.2 6.6 85.2 5.4 88.8 7C85.8 10.8 81 12.4 76 12Z"/>
+        <path d="M90 11.8C93 17 98.6 18.2 102 16.6C99.4 13.2 94.8 11.6 90 11.8Z"/>
+      </g>
+      <path fill="none" stroke-width=".5" d="M16 12.2L27 7M30 12.9L41 17.8M46 12.8L57 8.2M61 12.5L72 17M76 12L86.4 7.8M90 11.8L99.6 16"/>
+    </g>
+    <g style="fill:#A8646E"><circle cx="106" cy="9.6" r="1.7"/><circle cx="110.6" cy="14" r="1.5"/><circle cx="113.4" cy="9.4" r="1.2"/></g>
+  </symbol>
+<symbol id="i-gul" viewBox="0 0 32 32">
+    <path d="M16.0 5.3Q22.3 2.8 24.3 9.4Q30.3 12.7 26.4 18.4Q27.4 25.1 20.6 25.6Q16.0 30.6 11.4 25.6Q4.6 25.1 5.6 18.4Q1.7 12.7 7.7 9.4Q9.7 2.8 16.0 5.3Z" style="fill:#EAD3CE" stroke="#8E4B57" stroke-width="1.1" stroke-linejoin="round"/>
+    <path d="M16.0 5.3L17.7 9.4M24.3 9.4L22.2 13.2M26.4 18.4L22.1 19.1M20.6 25.6L17.3 22.7M11.4 25.6L11.6 21.2M5.6 18.4L9.2 15.8M7.7 9.4L11.9 10.6" fill="none" stroke="#8E4B57" stroke-width=".6" stroke-linecap="round"/>
+    <path d="M16 16.2C17.9 15.4 17.8 13.2 16 12.8C13.6 12.3 12.1 14.7 12.6 17.1C13.2 20 17.1 21 19.5 19C22.4 16.6 21.5 11.6 18 10.1C14.1 8.6 9.6 11 9.1 15.5" fill="none" stroke="#8E4B57" stroke-width="1.1" stroke-linecap="round"/>
+  </symbol>
+</defs>
+<use href="#i-dal" xlink:href="#i-dal" x="0" y="3" width="120" height="24" transform="translate(120 0) scale(-1 1)"/>
+<use href="#i-gul" xlink:href="#i-gul" x="128" y="1" width="28" height="28"/>
+<use href="#i-dal" xlink:href="#i-dal" x="164" y="3" width="120" height="24"/>
+</svg>

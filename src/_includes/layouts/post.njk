@@ -1,0 +1,25 @@
+---
+layout: layouts/base.njk
+ogTur: article
+---
+{%- set onceki = collections.yazilar | getNextCollectionItem(page) %}
+{%- set sonraki = collections.yazilar | getPreviousCollectionItem(page) %}
+<article class="yazi dar">
+  <nav class="kirinti" aria-label="Konum"><a href="/yazilar/">Yazılar</a>{% if kategori %} <span aria-hidden="true">·</span> <a href="{{ kategori | kategoriAdres }}">{{ kategori }}</a>{% endif %}</nav>
+  <header class="yazi-baslik">
+    <h1>{{ title }}</h1>
+    <p class="yazi-bilgi"><time datetime="{{ page.date | isoTarih }}">{{ page.date | trTarih }}</time><span class="ara" aria-hidden="true">✦</span>{{ content | okumaSuresi }} dakikalık okuma</p>
+    {% include "partials/ayrac.njk" %}
+  </header>
+  {% if kapak %}<figure class="kapak"><img src="{{ kapak }}" alt="{{ kapakAciklama or '' }}"></figure>{% endif %}
+  <div class="yazi-govde">
+{{ content | safe }}
+  </div>
+  <p class="son-isaret" aria-hidden="true"><svg class="ikon"><use href="#i-gul"/></svg></p>
+  {% if onceki or sonraki %}
+  <nav class="yazi-gezinti" aria-label="Diğer yazılar">
+    {% if onceki %}<a class="onceki" href="{{ onceki.url }}"><span class="yon">← Önceki yazı</span><span class="ad">{{ onceki.data.title }}</span></a>{% endif %}
+    {% if sonraki %}<a class="sonraki" href="{{ sonraki.url }}"><span class="yon">Sonraki yazı →</span><span class="ad">{{ sonraki.data.title }}</span></a>{% endif %}
+  </nav>
+  {% endif %}
+</article>

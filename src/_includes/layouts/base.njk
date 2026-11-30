@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- set sayfaBasligi = (title + " · " + site.ad) if (title and page.url != "/") else (site.ad + " · " + site.slogan) %}
+  {%- set sayfaAciklama = ozet or description or site.aciklama %}
+  <title>{{ sayfaBasligi }}</title>
+  <meta name="description" content="{{ sayfaAciklama }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta name="theme-color" content="#F5EEE3">
+  <meta property="og:site_name" content="{{ site.ad }}">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:type" content="{{ ogTur or 'website' }}">
+  <meta property="og:title" content="{{ title or site.ad }}">
+  <meta property="og:description" content="{{ sayfaAciklama }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ gorseller.gul.buyuk }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.ad }}: Yazılar" href="/feed.xml">
+  <link rel="preload" href="/assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://thumb.wikimedia.org">
+  <link rel="stylesheet" href="/assets/css/site.css?v={{ surum }}">
+</head>
+<body>
+{% include "partials/ikonlar.njk" %}
+<a class="atla" href="#icerik">İçeriğe geç</a>
+
+<header class="kunye">
+  <div class="kunye-ust kap"><span>Yakın Çağ Tarihi Defteri</span><span class="yildiz" aria-hidden="true">✦</span><span>Kuruluş {{ site.kurulus }}</span></div>
+  <a class="marka" href="/" aria-label="{{ site.ad }}, ana sayfa">
+    <span class="monogram" aria-hidden="true"><svg><use href="#i-celenk"/></svg><span class="harf">FT</span></span>
+    <span class="ad">{{ site.ad }}</span>
+    <span class="slogan">{{ site.slogan }}</span>
+  </a>
+  <nav class="menu kap" aria-label="Ana menü">
+    <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Ana Sayfa</a>
+    <svg class="gul-ayrac" aria-hidden="true"><use href="#i-gul"/></svg>
+    <a href="/yazilar/"{% if page.url.startsWith("/yazilar/") %} aria-current="page"{% endif %}>Yazılar</a>
+    <svg class="gul-ayrac" aria-hidden="true"><use href="#i-gul"/></svg>
+    <a href="/hakkimda/"{% if page.url == "/hakkimda/" %} aria-current="page"{% endif %}>Hakkımda</a>
+  </nav>
+</header>
+
+<main id="icerik">
+{{ content | safe }}
+</main>
+
+<footer class="alt">
+  <div class="alt-bocekler" aria-hidden="true">
+    <svg class="ikon"><use href="#i-ari"/></svg>
+    <svg class="ikon"><use href="#i-kelebek"/></svg>
+    <svg class="ikon"><use href="#i-bocek"/></svg>
+  </div>
+  <div class="kap alt-izgara">
+    <div class="alt-marka">
+      <span class="monogram" aria-hidden="true"><svg><use href="#i-celenk"/></svg><span class="harf">FT</span></span>
+      <span><span class="ad">{{ site.ad }}</span><span class="slogan">{{ site.slogan }}</span></span>
+    </div>
+    <nav class="alt-menu" aria-label="Alt menü">
+      <a href="/">Ana Sayfa</a>
+      <a href="/yazilar/">Yazılar</a>
+      <a href="/hakkimda/">Hakkımda</a>
+      <a href="/feed.xml">RSS ile takip et</a>
+    </nav>
+    <p class="levha-notu">Sitedeki levhalar 19. ve 20. yüzyıl başından doğa tarihi gravürleridir: P.-J. Redouté (1817–1824), J. Curtis (1825–1839) ve É.-A. Séguy (1925). Hepsi kamu malıdır; kaynak: <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>.</p>
+  </div>
+  <p class="telif">© {{ yil }} {{ site.ad }} · Bütün hakları saklıdır</p>
+</footer>
+{% if sayfaJs %}<script src="/assets/js/{{ sayfaJs }}?v={{ surum }}" defer></script>{% endif %}
+</body>
+</html>

@@ -1,0 +1,11 @@
+{#- Kullanım: {% set lv = gorseller.gul %}{% set lvSinif = "..." %}{% include "partials/levha.njk" %} -#}
+<figure class="levha {{ lvSinif }}">
+  <div class="levha-cerceve">
+    <img eleventy:ignore src="{{ lv.kucuk }}" srcset="{{ lv.kucuk }} 500w, {{ lv.buyuk }} 960w" sizes="{{ lvBoyut or '(min-width: 760px) 400px, 80vw' }}" width="{{ lv.en }}" height="{{ lv.boy }}" alt="{{ lv.alt }}" loading="{{ lvYukleme or 'lazy' }}" decoding="async">
+    <svg class="kose k1" aria-hidden="true"><use href="#i-kose"/></svg>
+    <svg class="kose k2" aria-hidden="true"><use href="#i-kose"/></svg>
+    <svg class="kose k3" aria-hidden="true"><use href="#i-kose"/></svg>
+    <svg class="kose k4" aria-hidden="true"><use href="#i-kose"/></svg>
+  </div>
+  <figcaption><span class="levha-no">{{ lv.levha }}</span>{{ lv.kunye | safe }} · <a href="{{ lv.kaynak }}">{{ lv.eser }}</a></figcaption>
+</figure>

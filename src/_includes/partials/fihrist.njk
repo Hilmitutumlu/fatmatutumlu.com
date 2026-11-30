@@ -1,0 +1,15 @@
+{#- Kullanım: {% set liste = ... %}{% set baslangic = 1 %}{% include "partials/fihrist.njk" %} -#}
+{%- set bocekler = ["i-kelebek", "i-ari", "i-yusufcuk", "i-bocek"] %}
+<ol class="fihrist">
+  {%- for y in liste %}
+  <li data-kategori="{{ y.data.kategori | default('') }}">
+    <span class="no" aria-hidden="true">{{ (loop.index + (baslangic or 1) - 1) | roma }}.</span>
+    <div>
+      <a class="fihrist-baslik" href="{{ y.url }}"><span class="metin">{{ y.data.title }}</span><span class="nokta" aria-hidden="true"></span><time datetime="{{ y.date | isoTarih }}">{{ y.date | trTarih }}</time></a>
+      <p class="ozet">{{ y.data.ozet or (y.content | ozet) }}</p>
+      <p class="etiket">{% if y.data.kategori %}<a href="{{ y.data.kategori | kategoriAdres }}">{{ y.data.kategori }}</a> · {% endif %}{{ y.content | okumaSuresi }} dk okuma</p>
+    </div>
+    <svg class="fihrist-ikon" aria-hidden="true"><use href="#{{ bocekler[loop.index0 % 4] }}"/></svg>
+  </li>
+  {%- endfor %}
+</ol>
